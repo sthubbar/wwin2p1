@@ -1,23 +1,22 @@
 {
   "site": "n2p1",
   "n_top": 96,
-  "n_placed": 89,
-  "n_unplaced_no_geocode": 7,
+  "n_placed": 90,
+  "n_unplaced_no_geocode": 6,
   "n_unplaced_no_institution": 0,
   "unplaced": [
     "#15 Runbo Li [The High School Affiliated to Renmin University of China]",
     "#71 Stanley Yao Xiao [University of Northern British Columbia]",
     "#74 M. Nair [-]",
     "#75 A. J. Irving [-]",
-    "#83 Anitha Srinivasan [Saint Louis University Madrid]",
     "#85 Daniel Loughran [University of Bath]",
     "#86 Víctor Julio Ramírez Viñas [Simon Bolivar University]"
   ],
   "maps": [
     {
       "file": "10_top100_overview.png",
-      "stated_count": 89,
-      "drawn_count": 89,
+      "stated_count": 90,
+      "drawn_count": 90,
       "match": true,
       "names": [
         "Henryk Iwaniec",
@@ -98,6 +97,7 @@
         "L. Hajdu",
         "Alexander Dunn",
         "Sunil L. Naik",
+        "Anitha Srinivasan",
         "Jesse Thorner",
         "Emre Alkan",
         "Lasse Grimmelt",
@@ -110,7 +110,7 @@
         "Robert J. Lemke Oliver",
         "Hourong Qin"
       ],
-      "unplaced_no_geocode_in_region": 7
+      "unplaced_no_geocode_in_region": 6
     },
     {
       "file": "11_top100_north_america.png",
@@ -154,8 +154,8 @@
     },
     {
       "file": "12_top100_europe.png",
-      "stated_count": 39,
-      "drawn_count": 39,
+      "stated_count": 40,
+      "drawn_count": 40,
       "match": true,
       "names": [
         "D. R. Heath-Brown",
@@ -193,12 +193,13 @@
         "Régis de la Bretèche",
         "L. Hajdu",
         "Sunil L. Naik",
+        "Anitha Srinivasan",
         "Emre Alkan",
         "Lasse Grimmelt",
         "Stéphane R. Louboutin",
         "Eira J. Scourfield"
       ],
-      "unplaced_no_geocode_in_region": 5
+      "unplaced_no_geocode_in_region": 4
     },
     {
       "file": "13_top100_asia.png",
@@ -242,7 +243,7 @@
     "verified:2026-06-15(Claude,web; main campus)": 3,
     "legacy_gb_cache": 60,
     "verified:2026-06-20(Claude,web)": 9,
-    "openalex": 14,
+    "openalex": 15,
     "https://openalex.org/I197681013:mgpschool2026-07-04": 1,
     "verified:web (Claude,2026-09-03) IMSc Chennai": 1,
     "verified:web (Claude,2026-07-11)": 1
